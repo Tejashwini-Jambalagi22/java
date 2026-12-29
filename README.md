@@ -21,7 +21,7 @@ During these 30 days, I will solve one Java programming problem every day, start
 |---|---|---|
 | Day 01 | Even or Odd Number | ✅ Completed |
 | Day 02 | Positive, Negative or Zero |  ✅ Completed |
-| Day 03 | Largest of Two Numbers | ⏳ Upcoming |
+| Day 03 | Largest of Two Numbers | ✅ Completed |
 | Day 04 | Largest of Three Numbers | ⏳ Upcoming |
 | Day 05 | Swap Two Numbers | ⏳ Upcoming |
 | Day 06 | Leap Year | ⏳ Upcoming |
