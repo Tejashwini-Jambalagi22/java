@@ -25,7 +25,7 @@ During these 30 days, I will solve one Java programming problem every day, start
 | Day 04 | Largest of Three Numbers | ✅ Completed |
 | Day 05 | Swap Two Numbers | ✅ Completed|
 | Day 06 | Leap Year | ✅ Completed|
-| Day 07 | Simple Calculator | ⏳ Upcoming |
+| Day 07 | Simple Calculator | ✅ Completed|
 | Day 08 | Multiplication Table | ⏳ Upcoming |
 | Day 09 | Sum of First N Numbers | ⏳ Upcoming |
 | Day 10 | Factorial of a Number | ⏳ Upcoming |
